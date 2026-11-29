@@ -320,7 +320,7 @@ heading.grid(
 
 subheading = Label(
     root,
-    text="A Project by Yaswanth Sai Palaghat",
+    text="A Project by Deepak Singh",
     fg="white",
     bg="blue",
     font=("Aharoni", 25)
