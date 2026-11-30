@@ -5,7 +5,6 @@ import pandas as pd
 
 # ============================================================
 # SYMPTOMS
-# ============================================================
 
 l1 = [
     'back_pain', 'constipation', 'abdominal_pain', 'diarrhoea', 'mild_fever',
